@@ -1,0 +1,67 @@
+\relax 
+\citation{b1}
+\citation{b4}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-A}}Background and Motivation}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-B}}Proposed Approach}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-C}}Contributions}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {II}Theoretical Framework and Literature Review}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-A}}Image Representation}{1}{}\protected@file@percent }
+\citation{b6}
+\citation{b4}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-B}}Image Gradients and Sobel Operators}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-C}}Gradient Magnitude and Direction}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-D}}The Structure Tensor}{2}{}\protected@file@percent }
+\newlabel{eq:structure_tensor}{{7}{2}{}{}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {II-D}1}Properties of the Structure Tensor}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-E}}Eigenvalue Analysis of the Structure Tensor}{2}{}\protected@file@percent }
+\newlabel{eq:eigenvalues}{{13}{2}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-F}}Interpretation of Eigenvalues}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-G}}Color Structure Tensor}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-H}}Eigenvector Computation}{3}{}\protected@file@percent }
+\newlabel{eq:eigenvector}{{20}{3}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-I}}Numerical Example}{3}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Example Gradient Values}}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {III}Implementation and Methodology}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-A}}Algorithm Overview}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-B}}Edge-Oriented Character Selection}{4}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Character Selection Based on Edge Angle}}{4}{}\protected@file@percent }
+\newlabel{tab:chars}{{II}{4}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-C}}Brightness Fallback}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-D}}Threshold Selection}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Experiments and Results}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-A}}Experimental Setup}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-B}}Comparison at Different Resolutions}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {IV-B}1}Low Resolution (width = 20 characters)}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {IV-B}2}Medium Resolution (width = 40 characters)}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {IV-B}3}High Resolution (width = 80+ characters)}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-C}}Quantitative Analysis}{4}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Edge Detection Performance on Geometric Test Image}}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-D}}Visual Qualitative Analysis}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {IV-D}1}Perceptual Quality and Edge Continuity}{4}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Comparison of a circular shape. (Left) Standard brightness method results in jagged, blocky artifacts. (Right) Structure Tensor method uses directional characters (\texttt  {/}, \texttt  {\textbackslash }) to create a smoother, more continuous percept of the curve.}}{5}{}\protected@file@percent }
+\newlabel{fig:circle_compare}{{1}{5}{}{}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {IV-D}2}Line Connectivity and Orientation}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {IV-D}3}Color-Aware Edge Detection}{5}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Isoluminant Lines Test. (Left) Original image with red lines on a blue-teal background of equal luminance ($L \approx 76$). (Middle) Standard brightness method sees a uniform gray field. (Right) Color Structure Tensor correctly detects the boundaries between the colors, rendering the specific line orientations.}}{5}{}\protected@file@percent }
+\newlabel{fig:iso_lines}{{2}{5}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Isoluminant Checkerboard Test. (Left) Original Red/Green checkerboard ($L \approx 76$). (Middle) Standard method renders a blank gray region. (Right) Color Structure Tensor successfully recovers the grid structure from the chromatic gradients.}}{5}{}\protected@file@percent }
+\newlabel{fig:iso_checkerboard}{{3}{5}{}{}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {IV-D}4}Structural Similarity and Limitations}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-E}}Observations}{5}{}\protected@file@percent }
+\citation{b4}
+\bibcite{b1}{1}
+\bibcite{b2}{2}
+\bibcite{b3}{3}
+\bibcite{b4}{4}
+\bibcite{b5}{5}
+\bibcite{b6}{6}
+\bibcite{b7}{7}
+\bibcite{b8}{8}
+\@writefile{toc}{\contentsline {section}{\numberline {V}Discussion}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-A}}Relationship to Corner Detection}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-B}}Computational Considerations}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-C}}Extensions}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Conclusion}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{References}{6}{}\protected@file@percent }
+\gdef \@abspage@last{6}
